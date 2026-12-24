@@ -1,0 +1,8 @@
+# Packages the recorder uses. Verified on Python 3.12 (Windows: 2026-12-18, Intel Mac: 2026-12-24).
+# Keep this file ASCII-only: pip 24.0 (bundled with Python 3.12) reads it as cp932 on Japanese Windows and fails.
+sherpa-onnx==2.0.3
+numpy==2.5.5
+# Windows only. On a Mac, recorder/audio_mac.py records through a small app built from mac/.
+PyAudioWPatch==0.2.12.9 ; sys_platform == "win32"
+soundfile==0.14.0
+Markdown==3.11.4

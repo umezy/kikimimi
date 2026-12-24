@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 328" font-family="Hiragino Sans, Yu Gothic UI, Meiryo, Segoe UI, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect x="0" y="0" width="1000" height="328" rx="0" fill="#f7fafc" stroke="none" stroke-width="2"/>
+<rect x="16" y="16" width="590" height="296" rx="14" fill="#e8f2fb" stroke="#8fbbe0" stroke-width="2"/>
+<text x="34" y="46" font-size="18" fill="#0369a1" font-weight="700" text-anchor="start">あなたの PC の中</text>
+<rect x="34" y="92" width="112" height="84" rx="8" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<rect x="34" y="92" width="112" height="14" rx="6.0" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<g transform="translate(64,131) scale(0.5249999999999999)"><circle r="20" fill="#94a3b8"/><path d="M-34 58q0-32 34-32q34 0 34 32z" fill="#94a3b8"/></g>
+<g transform="translate(116,131) scale(0.5249999999999999)"><circle r="20" fill="#94a3b8"/><path d="M-34 58q0-32 34-32q34 0 34 32z" fill="#94a3b8"/></g>
+<text x="90" y="206" font-size="19" fill="#1e293b" font-weight="700" text-anchor="middle">会議</text>
+<text x="90" y="230" font-size="15" fill="#475569" font-weight="400" text-anchor="middle">相手と自分の声</text>
+<line x1="152" y1="134" x2="178" y2="134" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<rect x="190" y="62" width="190" height="232" rx="14" fill="#fff" stroke="#0369a1" stroke-width="3"/>
+<g transform="translate(285,104) scale(0.95)"><circle r="20" fill="#0369a1"/><path d="M-34 58q0-32 34-32q34 0 34 32z" fill="#0369a1"/></g>
+<g transform="translate(285,104) scale(0.95)"><path d="M-23 0a23 23 0 0 1 46 0" fill="none" stroke="#1e293b" stroke-width="5"/><rect x="-29" y="-5" width="11" height="18" rx="4" fill="#1e293b"/><rect x="18" y="-5" width="11" height="18" rx="4" fill="#1e293b"/></g>
+<text x="285" y="196" font-size="24" fill="#0369a1" font-weight="700" text-anchor="middle">速記係</text>
+<text x="285" y="219" font-size="15" fill="#0369a1" font-weight="400" text-anchor="middle">（プログラム）</text>
+<text x="285" y="248" font-size="16" fill="#1e293b" font-weight="400" text-anchor="middle">音を聞いて、</text>
+<text x="285" y="272" font-size="16" fill="#1e293b" font-weight="400" text-anchor="middle">1 発言ずつ文字にする</text>
+<line x1="384" y1="134" x2="394" y2="134" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<rect x="406" y="62" width="186" height="232" rx="14" fill="#fff" stroke="#0369a1" stroke-width="3"/>
+<g transform="translate(492,104) scale(0.95)"><circle r="20" fill="#0369a1"/><path d="M-34 58q0-32 34-32q34 0 34 32z" fill="#0369a1"/></g>
+<g transform="translate(512,128) scale(0.95)"><rect width="28" height="34" rx="3" fill="#fffef5" stroke="#1e293b" stroke-width="2"/><path d="M6 10h16M6 18h16M6 26h10" stroke="#1e293b" stroke-width="2"/></g>
+<text x="499" y="196" font-size="24" fill="#0369a1" font-weight="700" text-anchor="middle">連絡係</text>
+<text x="499" y="219" font-size="15" fill="#0369a1" font-weight="400" text-anchor="middle">（プログラム）</text>
+<text x="499" y="248" font-size="16" fill="#1e293b" font-weight="400" text-anchor="middle">増えた発言を、</text>
+<text x="499" y="272" font-size="16" fill="#1e293b" font-weight="400" text-anchor="middle">まとめて届ける</text>
+<line x1="612" y1="134" x2="654" y2="134" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<text x="637" y="112" font-size="16" fill="#1e293b" font-weight="700" text-anchor="middle">文字</text>
+<rect x="670" y="16" width="314" height="296" rx="14" fill="#fff3e6" stroke="#eab07a" stroke-width="2"/>
+<text x="688" y="46" font-size="18" fill="#9a3412" font-weight="700" text-anchor="start">Claude のアプリ</text>
+<text x="818" y="46" font-size="14" fill="#9a3412" font-weight="400" text-anchor="start">（会議用のセッション）</text>
+<g transform="translate(744,134) scale(0.85)"><circle r="42" fill="#ea7a3b"/><path d="M0-30L6-6L30 0L6 6L0 30L-6 6L-30 0L-6-6Z" fill="#fff"/></g>
+<text x="744" y="206" font-size="22" fill="#9a3412" font-weight="700" text-anchor="middle">Claude</text>
+<text x="744" y="238" font-size="16" fill="#1e293b" font-weight="400" text-anchor="middle">要点を書く</text>
+<text x="744" y="262" font-size="16" fill="#1e293b" font-weight="400" text-anchor="middle">先回りで調べる</text>
+<text x="744" y="286" font-size="16" fill="#1e293b" font-weight="400" text-anchor="middle">質問に答える</text>
+<line x1="790" y1="134" x2="808" y2="134" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<rect x="822" y="62" width="150" height="232" rx="8" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="836" y="90" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">要点</text>
+<text x="874" y="90" font-size="15" fill="#475569" font-weight="400" text-anchor="start">（例）</text>
+<text x="836" y="124" font-size="14" fill="#9a3412" font-weight="700" text-anchor="start">いま話していること</text>
+<text x="836" y="148" font-size="15" fill="#1e293b" font-weight="400" text-anchor="start">来週の定例を、</text>
+<text x="836" y="170" font-size="15" fill="#1e293b" font-weight="400" text-anchor="start">何曜日にするか</text>
+<text x="836" y="208" font-size="14" fill="#9a3412" font-weight="700" text-anchor="start">決まったこと</text>
+<text x="836" y="232" font-size="15" fill="#1e293b" font-weight="400" text-anchor="start">来週の定例は</text>
+<text x="836" y="254" font-size="15" fill="#1e293b" font-weight="400" text-anchor="start">水曜にする</text>
+</svg>

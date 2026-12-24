@@ -1,0 +1,218 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<title>会議の要点</title>
+<style>
+body{font-family:"Yu Gothic UI","Meiryo",sans-serif;margin:0;color:#1f1f1f;background:#fff;font-size:15px;line-height:1.7}
+header{position:sticky;top:0;z-index:1;background:#f6f6f4;border-bottom:1px solid #e4e4e0;padding:8px 16px;font-size:12px;color:#666;display:flex;flex-wrap:wrap;gap:2px 14px}
+header #st{margin-left:auto}
+.go{background:#eaf3ea;border-bottom:1px solid #cfe0cf;padding:10px 16px;font-size:13px;color:#3d4d3d;display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px}
+.go button{font:inherit;font-size:16px;font-weight:700;border:0;border-radius:8px;background:#2e8b4a;color:#fff;padding:7px 26px;cursor:pointer;white-space:nowrap}
+.go button:hover{background:#267a3f}
+.go button:disabled{background:#8fb79a;cursor:default}
+.go button:focus-visible{outline:2px solid #f0a020;outline-offset:2px}
+.go span{flex:1 1 220px}
+.mode{background:#f6f6f4;border-bottom:1px solid #e4e4e0;padding:7px 16px;font-size:13px;color:#555;display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px}
+.mode .seg{display:inline-flex;border:1px solid #2f6db3;border-radius:6px;overflow:hidden}
+.mode+.mode{border-top:0}
+.mode .lb{font-size:12px;color:#777;min-width:5em}
+.mode button{font:inherit;font-weight:600;border:0;background:#fff;color:#2f6db3;padding:3px 16px;cursor:pointer}
+.mode button+button{border-left:1px solid #2f6db3}
+.mode button[aria-pressed=true]{background:#2f6db3;color:#fff}
+.mode button:focus-visible{outline:2px solid #f0a020;outline-offset:-3px}
+.tools{background:#fbfbfa;border-bottom:1px solid #e4e4e0;padding:6px 16px;font-size:13px;color:#555;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 14px}
+.tools form{display:flex;align-items:center;gap:6px;flex:1 1 260px;margin:0}
+.tools input{font:inherit;flex:1 1 auto;min-width:120px;padding:3px 8px;border:1px solid #c9c9c2;border-radius:6px}
+.tools button,.tools a{font:inherit;border:1px solid #c9c9c2;border-radius:6px;background:#fff;color:#444;padding:3px 10px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.tools form button{border-color:#c08a00;color:#8a6200;font-weight:600}
+.tools button:focus-visible,.tools a:focus-visible,.tools input:focus-visible{outline:2px solid #f0a020;outline-offset:1px}
+.tools .links{display:flex;gap:6px;flex-wrap:wrap}
+#mr{font-size:12px;color:#2c5d2c}
+#au{white-space:nowrap}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin:0 4px 0 0;background:#bbb;vertical-align:baseline}
+.dot~.dot{margin-left:12px}
+.dot.on{background:#2e9b4f}
+.dot.wait{background:#e0a030}
+main{padding:12px 20px 40px}
+h1{font-size:17px;font-weight:600;margin:4px 0 0;color:#666}
+h2{font-size:21px;font-weight:700;margin:34px 0 10px;padding:7px 12px;background:#e6eef7;border-left:6px solid #2f6db3;border-radius:0 6px 6px 0;line-height:1.4}
+h3{font-size:18px;font-weight:700;margin:26px 0 4px;padding-top:14px;border-top:1px solid #dcdcd6;line-height:1.4}
+h2+h3{border-top:none;padding-top:0;margin-top:14px}
+p{margin:4px 0 10px}
+blockquote{margin:4px 0 12px;padding:6px 12px;background:#f5f4f8;border-left:3px solid #b9aed6;border-radius:0 6px 6px 0;font-size:14px;color:#444}
+blockquote p{margin:0}
+blockquote.star{background:#fff6d8;border-left-color:#e0a800}
+button.ts{font:inherit;font-size:.92em;border:0;background:none;color:#2f6db3;padding:0;cursor:pointer;text-decoration:underline dotted}
+button.ts:focus-visible{outline:2px solid #f0a020}
+.src{margin:6px 0 12px;padding:8px 12px;background:#f3f6f2;border:1px solid #d5ddd2;border-radius:6px;font-size:13px;line-height:1.6;color:#333}
+.src b{display:block;font-size:12px;color:#666;font-weight:600;margin-bottom:2px}
+.src div.hit{background:#fff4c2}
+ul{margin:2px 0 6px;padding-left:22px}
+li.new{background:#fff4c2;transition:background 2.5s}
+.wait{color:#888;margin-top:40px;text-align:center}
+.wait small{display:block;margin-top:10px;font-size:13px;line-height:1.8}
+.end{background:#e8f3e8;border:1px solid #b8d8b8;border-radius:6px;padding:6px 10px;margin:16px 0 4px;color:#2c5d2c}
+.warn{background:#fdf0e0;border:1px solid #f0c890;border-radius:6px;padding:6px 10px;margin:8px 0;color:#7a4a10;font-size:13px}
+hr{border:none;border-top:1px solid #ddd;margin:20px 0}
+[hidden]{display:none!important}
+</style></head><body>
+<header><span>127.0.0.1 ・ kikimimi 会議の要点（この PC の中だけ）</span><span id="au"></span><span id="st">-</span></header>
+<div class="go" id="go" hidden><button type="button" id="gb">始めて</button><span id="gh" role="status"></span></div>
+<div class="mode"><span class="lb">書き方</span><span class="seg" role="group" aria-label="書き方"><button type="button" data-mode="meeting">会議</button><button type="button" data-mode="chat">雑談</button></span><span id="mh"></span></div>
+<div class="mode" id="ev"><span class="lb">更新の間隔</span><span class="seg" role="group" aria-label="更新の間隔"><button type="button" data-every="15">こまめ 15 秒</button><button type="button" data-every="30">ふつう 30 秒</button><button type="button" data-every="60">ゆっくり 60 秒</button></span><span id="eh"></span></div>
+<div class="tools"><form id="memo" hidden><input id="mt" maxlength="300" autocomplete="off" placeholder="メモを書く（空のまま押すと、いまの所に印）" aria-label="メモ"><button type="submit">★ メモ</button><span id="mr" role="status"></span></form><span class="links"><button type="button" id="cn" hidden>要点をコピー</button><button type="button" id="cm" hidden>議事録をコピー</button><a href="/list">過去の会議</a></span></div>
+<main id="m"><div class="wait">会議の始まりを待っています</div></main>
+<script>
+const fixed = location.pathname.startsWith('/m/') ? decodeURIComponent(location.pathname.slice(3).replace(/\/$/, '')) : '';
+let last = null, seen = new Set(), folder = '', sending = false, addons = '', marking = false, markTimer = 0, starting = false, watched = true, manual = false;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function waitHtml(){
+  const auto = addons ? addons + ' は、入るだけで始まります。<br>ほかの会議は、' : '';
+  return '<div class="wait">会議の始まりを待っています<small>' + auto + '上の「始めて」を押すと、記録が始まります。</small></div>';
+}
+const HINT = {meeting: '話した人の名前と、決まったこと・担当も書きます', chat: '話の中身だけを書きます。話した人の名前と担当は書きません'};
+// 使用量の「約 2 倍」「約半分」は、同じ会議を 3 つの間隔で流して測った（2026-12-24）
+const PACE = {15: '要点が早く出ます。Claude の使用量は 30 秒の約 2 倍です', 30: '15 秒にすると Claude の使用量は約 2 倍、60 秒なら約半分です', 60: '要点が遅れて出ます。Claude の使用量は 30 秒の約半分です'};
+function showEvery(d){
+  document.getElementById('ev').hidden = !!fixed && d.ended;
+  document.querySelectorAll('[data-every]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.every === d.every));
+  document.getElementById('eh').textContent = (d.folder && !d.ended ? '' : '次の会議 1 回だけに効きます。') + PACE[d.every];
+}
+function showMode(d){
+  document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === d.mode));
+  document.getElementById('mh').textContent = (d.folder ? '' : '次の会議: ') + HINT[d.mode] + (d.ended ? '（書き終えたあとに替えたら、Claude に「書き直して」と伝えてください）' : '');
+}
+// 記録していないときだけ出す。Claude（連絡係）が待っていなければ、押しても要点は出ないので、先にそう伝える
+function showGo(recording, ended){
+  document.getElementById('go').hidden = recording;
+  if(starting) return;
+  document.getElementById('gh').textContent = watched ? (ended ? '次の' : '') + '会議が始まったら押してください。PC から出る音とマイクの記録が始まります'
+    : 'Claude がまだ待っていません。' + (ended ? '次の会議の前に、' : '') + 'Claude に「/kikimimi」と書いてください（いま押すと、記録だけが先に始まります）';
+}
+document.getElementById('gb').addEventListener('click', async () => {
+  if(starting) return;
+  starting = true;
+  const b = document.getElementById('gb'), h = document.getElementById('gh');
+  b.disabled = true; h.textContent = '記録を始めています';
+  try{
+    const r = await fetch('/api/meeting/start', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({by:'button'})});
+    if(!r.ok) throw 0;
+    await tick();
+  }catch(e){ h.textContent = '始められませんでした。Claude に「始めて」と書いてください'; await new Promise(r => setTimeout(r, 4000)); }
+  b.disabled = false; starting = false; tick();
+});
+async function choose(path, body, hint, failed){
+  sending = true;
+  try{
+    const r = await fetch(path, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({folder: fixed || folder, ...body})});
+    if(!r.ok) throw 0;
+  }catch(e){ document.getElementById(hint).textContent = failed; await new Promise(r => setTimeout(r, 2000)); }
+  sending = false; tick();
+}
+document.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => choose('/api/meeting/mode', {mode: b.dataset.mode}, 'mh', '書き方を替えられませんでした')));
+document.querySelectorAll('[data-every]').forEach(b => b.addEventListener('click', () => choose('/api/meeting/every', {every: +b.dataset.every}, 'eh', '間隔を替えられませんでした')));
+function ago(sec){ return sec < 90 ? Math.round(sec) + ' 秒前' : Math.round(sec / 60) + ' 分前'; }
+function dot(label, sec){
+  // 緑: いま音が届いている / 黄: 少し前まで届いていた / 灰: 届いていない
+  const cls = sec === null || sec === undefined ? '' : sec < 5 ? 'on' : sec < 60 ? 'wait' : '';
+  const note = sec === null || sec === undefined ? '（まだ届いていません）' : sec < 5 ? '' : '（' + ago(sec) + '）';
+  return '<span class="dot ' + cls + '"></span>' + label + note;
+}
+function showAudio(s){
+  const a = s && s.recording && s.audio;
+  document.getElementById('au').innerHTML = a ? dot('自分の音', a.mic) + dot('相手の音', a.others) : '';
+}
+// 終わった会議の議事録の [分:秒] を、押せる形にする。押すと、その前後の記録が下に出る（もう 1 度押すと閉じる）
+function linkTimes(root){
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), nodes = [];
+  while(walker.nextNode()){ if(/\[\d{1,3}:\d\d\]/.test(walker.currentNode.textContent) && !walker.currentNode.parentElement.closest('button,a,code,pre')) nodes.push(walker.currentNode); }
+  nodes.forEach(n => {
+    const frag = document.createDocumentFragment();
+    n.textContent.split(/(\[\d{1,3}:\d\d\])/).forEach(part => {
+      const m = /^\[(\d{1,3}):(\d\d)\]$/.exec(part);
+      if(!m){ frag.appendChild(document.createTextNode(part)); return; }
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'ts'; b.textContent = part; b.dataset.t = +m[1] * 60 + +m[2]; b.title = 'この時刻の前後の記録を見る';
+      frag.appendChild(b);
+    });
+    n.replaceWith(frag);
+  });
+}
+document.addEventListener('click', async e => {
+  const b = e.target.closest('button.ts'); if(!b) return;
+  const host = b.closest('p,li,td,h3,h2,blockquote') || b.parentElement, row = host.closest('tr');
+  const open = b._box; if(open){ open.remove(); b._box = null; return; }
+  const box = document.createElement('div'); box.className = 'src'; box.textContent = '読み込んでいます';
+  if(row){ const tr = document.createElement('tr'), td = document.createElement('td'); td.colSpan = row.children.length; td.appendChild(box); tr.appendChild(td); row.after(tr); b._box = tr; } else { host.after(box); b._box = box; }
+  try{
+    const r = await (await fetch('/api/record/' + encodeURIComponent(fixed || folder) + '?at=' + b.dataset.t, {cache:'no-store'})).json();
+    box.textContent = '';
+    const head = document.createElement('b'); head.textContent = b.textContent + ' の前後の記録（文字起こしのまま）'; box.appendChild(head);
+    if(!(r.lines || []).length){ box.appendChild(document.createTextNode('この時刻の近くに、記録の行がありません')); return; }
+    r.lines.forEach(l => { const d = document.createElement('div'); d.textContent = l; const m = /^\[(\d{1,3}):(\d\d)\]/.exec(l); if(m && Math.abs(+m[1] * 60 + +m[2] - b.dataset.t) <= 5) d.className = 'hit'; box.appendChild(d); });
+  }catch(err){ box.textContent = '記録を読めませんでした'; }
+});
+async function copyText(kind, btn){
+  const old = btn.textContent;
+  try{
+    const r = await fetch('/api/text/' + encodeURIComponent(fixed || folder) + '/' + kind, {cache:'no-store'});
+    if(!r.ok) throw 0;
+    const t = await r.text();
+    try{ await navigator.clipboard.writeText(t); }
+    catch(e){ const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); const done = document.execCommand('copy'); ta.remove(); if(!done) throw 0; }
+    btn.textContent = 'コピーしました';
+  }catch(e){ btn.textContent = 'コピーできませんでした'; }
+  setTimeout(() => { btn.textContent = old; }, 2000);
+}
+document.getElementById('cn').addEventListener('click', e => copyText('notes', e.currentTarget));
+document.getElementById('cm').addEventListener('click', e => copyText('minutes', e.currentTarget));
+document.getElementById('memo').addEventListener('submit', async e => {
+  e.preventDefault();
+  const box = document.getElementById('mt'), out = document.getElementById('mr');
+  if(marking) return;  // 続けて押しても、同じメモを 2 回入れない
+  marking = true;
+  const text = box.value; box.value = '';
+  try{
+    const r = await (await fetch('/api/mark', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({text})})).json();
+    if(!r.ok) throw 0;
+    out.textContent = r.line.slice(1, 6) + ' に入れました。次の要点に入ります';
+  }catch(err){ out.textContent = '入れられませんでした（記録していません）'; if(!box.value) box.value = text; }
+  marking = false;
+  clearTimeout(markTimer); markTimer = setTimeout(() => { out.textContent = ''; }, 6000);
+});
+async function tick(){
+  try{
+    const r = await fetch(fixed ? '/api/live/' + encodeURIComponent(fixed) : '/api/live', {cache:'no-store'});
+    const d = await r.json();
+    let st = d.folder ? ((d.ended ? '終わった会議' : '記録中') + ' ・ 記録 ' + d.lines + ' 行 ・ 要点の更新 ' + (d.updated || '-')) : '速記係は待っています';
+    let rec = false;
+    if(!fixed){
+      try{ const s = await (await fetch('/api/status',{cache:'no-store'})).json(); const a = s.addons || {}; rec = !!s.recording; watched = s.watched !== false; manual = !!s.manual; showGo(rec, d.ended); showAudio(s); addons = [a.meet && 'Meet', a.discord && 'Discord'].filter(Boolean).join(' と '); if(s.name_warning) st += ' ・ 相手の名前が届いていません'; if(s.audio_warning) st += ' ・ 相手の音が取れていません（出力装置を確かめて）'; }catch(e){}
+    }
+    document.getElementById('st').textContent = st;
+    document.getElementById('memo').hidden = !rec;
+    document.getElementById('cn').hidden = !d.has_notes;
+    document.getElementById('cm').hidden = !d.has_minutes;
+    if(!sending){ showMode(d); showEvery(d); }
+    if(d.folder !== folder){ folder = d.folder; last = null; seen = new Set(); }
+    const m = document.getElementById('m');
+    if(!d.folder){ if(last !== 'wait' + addons){ m.innerHTML = waitHtml(); last = 'wait' + addons; } return; }
+    if(!d.html){
+      const key = ['empty', d.every, d.title, d.ended, watched, manual].join('|');
+      if(last !== key){
+        m.innerHTML = '<div class="wait">' + (d.title ? esc(d.title) + ' の' : '') + (d.ended ? '記録は終わりました。要点はまだありません' : '記録が始まりました。' + (watched ? '要点は ' + d.every + ' 秒ほどで出ます' : '要点を出すには、Claude に「/kikimimi」と書いてください'))
+          + (manual && !d.ended ? '<small>終わったら、Claude に「終わった」と書いてください。</small>' : '') + '</div>';
+        last = key;
+      }
+      return;
+    }
+    if(d.key !== last){
+      last = d.key; m.innerHTML = d.html;
+      m.querySelectorAll('li').forEach(li => { const f = li.firstChild; if(f && f.nodeType === 3 && /^\[[ xX]\] /.test(f.textContent)){ const done = /^\[[xX]\]/.test(f.textContent); f.textContent = f.textContent.slice(4); const b = document.createElement('input'); b.type = 'checkbox'; b.disabled = true; b.checked = done; b.style.marginRight = '6px'; li.prepend(b); li.style.listStyle = 'none'; li.style.marginLeft = '-18px'; } });
+      m.querySelectorAll('blockquote').forEach(q => { if(q.textContent.trim().startsWith('⭐')) q.classList.add('star'); });
+      if(d.ended) linkTimes(m);
+      const lis = [...m.querySelectorAll('li')];
+      lis.forEach(li => { const t = li.textContent; if(seen.size && !seen.has(t)){ li.classList.add('new'); setTimeout(() => li.classList.remove('new'), 2500); } });
+      seen = new Set(lis.map(li => li.textContent));
+    }
+  }catch(e){ document.getElementById('st').textContent = '速記係に繋がりません'; }
+}
+setInterval(tick, 2000); tick();
+</script></body></html>

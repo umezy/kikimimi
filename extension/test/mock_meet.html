@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Meet - abc-defg-hij</title>
+<!--
+  Google Meet に似せた作り物のページ（拡張の確かめ用）。本物の Meet の作りとは違う所がある。
+  退出ボタン・参加者の枠・話している印・参加者の一覧を、公開の拡張が読んでいる形
+  （aria-label・role・data-* 属性・アイコンの文字・一部の class 名）で作ってある。
+  URL の ? の後ろ:
+    shim=1        作り物の chrome（test/chrome_shim.js）と拡張の content script をこのページで読む（拡張を入れずに確かめる）
+    fast=1        shim のとき、待ち時間を短くする（「話している」印が読めない知らせを 4 秒など）
+    scenario=auto 決まった筋書き（入る→話す→参加者が増える→出る）を自動で流す
+    variant=en    英語の表示（Leave call・Participants・You）
+    variant=bare  aria-label や class 名の手がかりを外し、予備の探し方（アイコンの文字・縁取り）だけで読めるか
+    marks=0       枠に「話している」印を出さない（印が読めないときに、名前を送らず知らせるか）
+    pinned=1      Alice の枠をいつも「話している」の形にしておく（ピン留めの縁取りの取り違えを確かめる）
+-->
+<style>
+  body { margin: 0; font: 14px/1.5 system-ui, "Yu Gothic UI", sans-serif; background: #202124; color: #e8eaed; }
+  #prejoin, #call { padding: 16px; }
+  .tiles { display: grid; grid-template-columns: repeat(3, 200px); gap: 12px; margin: 12px 0; }
+  .tile { position: relative; height: 120px; background: #3c4043; border-radius: 8px; padding: 8px; box-sizing: border-box; }
+  .tile.ring-on { box-shadow: 0 0 0 3px rgb(138, 180, 248); }
+  .tile .label { position: absolute; left: 8px; bottom: 8px; }
+  .tile .ind { width: 12px; height: 12px; border-radius: 6px; background: #8ab4f8; position: absolute; right: 8px; top: 8px; }
+  .tile .ind.off { display: none; }
+  .google-symbols { font-style: normal; font-size: 11px; color: #9aa0a6; margin-right: 4px; }
+  .toolbar { display: flex; gap: 8px; }
+  .toolbar button { background: #3c4043; color: #e8eaed; border: 0; border-radius: 16px; padding: 6px 12px; }
+  .toolbar button.leave { background: #ea4335; }
+  aside { background: #fff; color: #202124; padding: 8px; border-radius: 8px; width: 260px; margin-top: 12px; }
+  #testpanel { background: #fff; color: #202124; padding: 8px 16px; border-top: 4px solid #fbbc04; }
+  #testpanel button { margin: 2px; }
+  #log { font: 12px/1.4 Consolas, monospace; white-space: pre-wrap; max-height: 320px; overflow: auto; background: #f8f9fa; padding: 6px; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="testpanel">
+  <strong>作り物の Meet（拡張の確かめ用）</strong>
+  <div id="controls"></div>
+  <div>送られた知らせ（shim=1 のときだけ）: <span id="count">0</span> 件</div>
+  <div id="log"></div>
+</div>
+<script src="/test/mock_meet.js"></script>
+</body>
+</html>

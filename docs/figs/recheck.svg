@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1040" font-family="Hiragino Sans, Yu Gothic UI, Meiryo, Segoe UI, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect x="0" y="0" width="1200" height="1040" rx="0" fill="#f7fafc" stroke="none" stroke-width="2"/>
+<text x="600" y="48" font-size="29" fill="#1e293b" font-weight="700" text-anchor="middle">頼んだ会議だけ、あとから聞き直して文字の誤りを直す</text>
+<text x="600" y="80" font-size="18" fill="#475569" font-weight="400" text-anchor="middle">上の青い範囲は、どの会議でも動く。下の緑の範囲は、頼んだときだけ動く</text>
+<rect x="30" y="100" width="1140" height="262" rx="16" fill="#e8f2fb" stroke="#8fbbe0" stroke-width="2"/>
+<text x="54" y="136" font-size="21" fill="#0369a1" font-weight="700" text-anchor="start">会議の最中と、終わった直後</text>
+<text x="340" y="135" font-size="17" fill="#475569" font-weight="400" text-anchor="start">聞き直しを頼んでも、ここは変わらない</text>
+<rect x="54" y="170" width="150" height="108" rx="8" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<rect x="54" y="170" width="150" height="18" rx="8.0" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<g transform="translate(94,220) scale(0.7)"><circle r="20" fill="#94a3b8"/><path d="M-34 58q0-32 34-32q34 0 34 32z" fill="#94a3b8"/></g>
+<g transform="translate(164,220) scale(0.7)"><circle r="20" fill="#94a3b8"/><path d="M-34 58q0-32 34-32q34 0 34 32z" fill="#94a3b8"/></g>
+<text x="129" y="308" font-size="19" fill="#1e293b" font-weight="700" text-anchor="middle">会議</text>
+<line x1="212" y1="226" x2="252" y2="226" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<rect x="266" y="158" width="190" height="184" rx="14" fill="#fff" stroke="#0369a1" stroke-width="3"/>
+<g transform="translate(361,194) scale(0.9)"><circle r="20" fill="#0369a1"/><path d="M-34 58q0-32 34-32q34 0 34 32z" fill="#0369a1"/></g>
+<g transform="translate(361,194) scale(0.9)"><path d="M-23 0a23 23 0 0 1 46 0" fill="none" stroke="#1e293b" stroke-width="5"/><rect x="-29" y="-5" width="11" height="18" rx="4" fill="#1e293b"/><rect x="18" y="-5" width="11" height="18" rx="4" fill="#1e293b"/></g>
+<text x="361" y="278" font-size="23" fill="#0369a1" font-weight="700" text-anchor="middle">速記係</text>
+<text x="361" y="302" font-size="14" fill="#0369a1" font-weight="400" text-anchor="middle">（プログラム）</text>
+<text x="361" y="327" font-size="16" fill="#1e293b" font-weight="400" text-anchor="middle">すぐに文字にする</text>
+<line x1="462" y1="196" x2="500" y2="196" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<line x1="462" y1="304" x2="500" y2="304" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<rect x="514" y="158" width="250" height="76" rx="4" fill="#fffef5" stroke="#a3a3a3" stroke-width="2"/>
+<text x="530" y="188" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">会議中の記録</text>
+<text x="530" y="214" font-size="15" fill="#475569" font-weight="400" text-anchor="start">話したことの文字</text>
+<rect x="514" y="262" width="186" height="80" rx="10" fill="#fff" stroke="#0369a1" stroke-width="2"/>
+<rect x="526" y="297.0" width="5" height="10" rx="2" fill="#0369a1" stroke="none" stroke-width="2"/>
+<rect x="535" y="291.0" width="5" height="22" rx="2" fill="#0369a1" stroke="none" stroke-width="2"/>
+<rect x="544" y="285.0" width="5" height="34" rx="2" fill="#0369a1" stroke="none" stroke-width="2"/>
+<rect x="553" y="293.0" width="5" height="18" rx="2" fill="#0369a1" stroke="none" stroke-width="2"/>
+<rect x="562" y="282.0" width="5" height="40" rx="2" fill="#0369a1" stroke="none" stroke-width="2"/>
+<rect x="571" y="289.0" width="5" height="26" rx="2" fill="#0369a1" stroke="none" stroke-width="2"/>
+<rect x="580" y="296.0" width="5" height="12" rx="2" fill="#0369a1" stroke="none" stroke-width="2"/>
+<rect x="589" y="287.0" width="5" height="30" rx="2" fill="#0369a1" stroke="none" stroke-width="2"/>
+<rect x="598" y="294.0" width="5" height="16" rx="2" fill="#0369a1" stroke="none" stroke-width="2"/>
+<text x="614" y="296" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">録った音</text>
+<text x="614" y="322" font-size="15" fill="#475569" font-weight="400" text-anchor="start">30 日残る</text>
+<line x1="772" y1="196" x2="846" y2="196" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<rect x="862" y="158" width="284" height="184" rx="14" fill="#fff3e6" stroke="#eab07a" stroke-width="2"/>
+<g transform="translate(914,216) scale(0.8)"><circle r="42" fill="#ea7a3b"/><path d="M0-30L6-6L30 0L6 6L0 30L-6 6L-30 0L-6-6Z" fill="#fff"/></g>
+<text x="962" y="210" font-size="22" fill="#9a3412" font-weight="700" text-anchor="start">Claude</text>
+<text x="962" y="238" font-size="16" fill="#1e293b" font-weight="400" text-anchor="start">記録を読んで</text>
+<text x="884" y="290" font-size="16" fill="#1e293b" font-weight="400" text-anchor="start">会議中に要点、終わったら</text>
+<text x="884" y="316" font-size="16" fill="#1e293b" font-weight="400" text-anchor="start">すぐ議事録を書く</text>
+<rect x="30" y="420" width="1140" height="448" rx="16" fill="#e7f6ea" stroke="#15803d" stroke-width="3"/>
+<text x="118" y="458" font-size="21" fill="#166534" font-weight="700" text-anchor="start">会議のあと、Claude に「もっと正確に」と頼んだときだけ</text>
+<text x="760" y="457" font-size="16" fill="#475569" font-weight="400" text-anchor="start">会議から 30 日以内</text>
+<path d="M600 342V398H92V486" fill="none" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<text x="110" y="389" font-size="16" fill="#1e293b" font-weight="700" text-anchor="start">録った音を、もう 1 度使う</text>
+<rect x="54" y="500" width="214" height="248" rx="14" fill="#fff" stroke="#15803d" stroke-width="3"/>
+<g transform="translate(161,540) scale(0.95)"><circle r="20" fill="#15803d"/><path d="M-34 58q0-32 34-32q34 0 34 32z" fill="#15803d"/></g>
+<g transform="translate(161,540) scale(0.95)"><path d="M-23 0a23 23 0 0 1 46 0" fill="none" stroke="#1e293b" stroke-width="5"/><rect x="-29" y="-5" width="11" height="18" rx="4" fill="#1e293b"/><rect x="18" y="-5" width="11" height="18" rx="4" fill="#1e293b"/></g>
+<text x="161" y="632" font-size="23" fill="#166534" font-weight="700" text-anchor="middle">聞き直し係</text>
+<text x="161" y="655" font-size="14" fill="#166534" font-weight="400" text-anchor="middle">（プログラム）</text>
+<text x="161" y="684" font-size="16" fill="#1e293b" font-weight="400" text-anchor="middle">会議中より正確な</text>
+<text x="161" y="706" font-size="16" fill="#1e293b" font-weight="400" text-anchor="middle">モデルで、文字にする</text>
+<rect x="330" y="520" width="310" height="92" rx="4" fill="#fffef5" stroke="#a3a3a3" stroke-width="2"/>
+<text x="344" y="547" font-size="17" fill="#1e293b" font-weight="700" text-anchor="start">会議中の記録</text>
+<text x="344" y="569" font-size="14" fill="#475569" font-weight="400" text-anchor="start">速記係の文字</text>
+<text x="344" y="599" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">来週の<tspan fill="#dc2626" font-weight="700">提例</tspan>は、水曜に</text>
+<rect x="330" y="684" width="310" height="92" rx="4" fill="#fffef5" stroke="#15803d" stroke-width="3"/>
+<text x="344" y="711" font-size="17" fill="#1e293b" font-weight="700" text-anchor="start">聞き直した文字</text>
+<text x="344" y="733" font-size="14" fill="#475569" font-weight="400" text-anchor="start">聞き直し係の文字</text>
+<text x="344" y="763" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">来週の<tspan fill="#1e293b" font-weight="700">定例</tspan>は、<tspan fill="#dc2626" font-weight="700">水量</tspan>に</text>
+<line x1="274" y1="722" x2="314" y2="722" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<path d="M728 234V566H654" fill="none" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<line x1="700" y1="650" x2="742" y2="650" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<path d="M646 590Q690 590 690 650M646 730Q690 730 690 650" fill="none" stroke="#334155" stroke-width="3"/>
+<rect x="758" y="490" width="166" height="320" rx="14" fill="#fff3e6" stroke="#eab07a" stroke-width="2"/>
+<g transform="translate(841,546) scale(0.85)"><circle r="42" fill="#ea7a3b"/><path d="M0-30L6-6L30 0L6 6L0 30L-6 6L-30 0L-6-6Z" fill="#fff"/></g>
+<text x="841" y="614" font-size="22" fill="#9a3412" font-weight="700" text-anchor="middle">Claude</text>
+<text x="841" y="650" font-size="16" fill="#1e293b" font-weight="400" text-anchor="middle">2 つを見比べ、</text>
+<text x="841" y="675" font-size="16" fill="#1e293b" font-weight="400" text-anchor="middle">前後の話も読んで、</text>
+<text x="841" y="700" font-size="16" fill="#1e293b" font-weight="400" text-anchor="middle">いちばん確からしい</text>
+<text x="841" y="725" font-size="16" fill="#1e293b" font-weight="400" text-anchor="middle">言葉を選ぶ</text>
+<text x="841" y="780" font-size="13" fill="#475569" font-weight="400" text-anchor="middle">2 つは間違え方が違う</text>
+<text x="841" y="798" font-size="13" fill="#475569" font-weight="400" text-anchor="middle">ので、誤りに気づける</text>
+<line x1="930" y1="650" x2="958" y2="650" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<rect x="974" y="490" width="172" height="320" rx="10" fill="#fff" stroke="#15803d" stroke-width="3"/>
+<text x="990" y="522" font-size="18" fill="#166534" font-weight="700" text-anchor="start">できる物</text>
+<text x="990" y="558" font-size="17" fill="#1e293b" font-weight="700" text-anchor="start">直した記録</text>
+<text x="990" y="652" font-size="17" fill="#1e293b" font-weight="700" text-anchor="start">直した所の一覧</text>
+<text x="990" y="738" font-size="17" fill="#1e293b" font-weight="700" text-anchor="start">直した議事録</text>
+<text x="990" y="584" font-size="16" fill="#1e293b" font-weight="400" text-anchor="start">来週の<tspan fill="#1e293b" font-weight="700">定例</tspan>は、</text>
+<text x="990" y="608" font-size="16" fill="#1e293b" font-weight="400" text-anchor="start">水曜に</text>
+<text x="990" y="678" font-size="15" fill="#1e293b" font-weight="400" text-anchor="start">「提例」→「定例」</text>
+<text x="990" y="700" font-size="14" fill="#475569" font-weight="400" text-anchor="start">なぜ直したかも残る</text>
+<text x="990" y="764" font-size="14" fill="#475569" font-weight="400" text-anchor="start">直す前の議事録も</text>
+<text x="990" y="784" font-size="14" fill="#475569" font-weight="400" text-anchor="start">写しが残る</text>
+<text x="54" y="846" font-size="14" fill="#475569" font-weight="400" text-anchor="start">例の文は作り物。モデルは、音を文字にする部品のこと。音は、会議中も聞き直しでも PC の外に出さない（Claude に渡るのは文字だけ）。</text>
+<rect x="30" y="892" width="370" height="122" rx="12" fill="#fff8e1" stroke="#e0b84c" stroke-width="2"/>
+<text x="48" y="924" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">会議中の要点と記録は、書き換えない</text>
+<text x="48" y="958" font-size="16" fill="#1e293b" font-weight="400" text-anchor="start">直した物は別にできる。</text>
+<text x="48" y="984" font-size="16" fill="#1e293b" font-weight="400" text-anchor="start">直す前の議事録も、写しが残る</text>
+<rect x="415" y="892" width="370" height="122" rx="12" fill="#fff8e1" stroke="#e0b84c" stroke-width="2"/>
+<text x="433" y="924" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">聞き直しの間、メモリを約 4.5 GB 使う</text>
+<text x="433" y="958" font-size="16" fill="#1e293b" font-weight="400" text-anchor="start">メモリの空きが少ない PC では、</text>
+<text x="433" y="984" font-size="16" fill="#1e293b" font-weight="400" text-anchor="start">ほかのアプリが重くなることがある</text>
+<rect x="800" y="892" width="370" height="122" rx="12" fill="#fff8e1" stroke="#e0b84c" stroke-width="2"/>
+<text x="818" y="924" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">頼んでから、できるまで約 40 分</text>
+<text x="818" y="958" font-size="16" fill="#1e293b" font-weight="400" text-anchor="start">1 時間の会議の場合。別の会議が</text>
+<text x="818" y="984" font-size="16" fill="#1e293b" font-weight="400" text-anchor="start">始まったら、聞き直しのほうが待つ</text>
+</svg>

@@ -1,0 +1,77 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<title>過去の会議</title>
+<style>
+body{font-family:"Yu Gothic UI","Meiryo",sans-serif;margin:0;color:#1f1f1f;background:#fff;font-size:15px;line-height:1.7}
+header{position:sticky;top:0;z-index:1;background:#f6f6f4;border-bottom:1px solid #e4e4e0;padding:8px 16px;font-size:12px;color:#666;display:flex;justify-content:space-between;gap:12px}
+header a{color:#2f6db3}
+main{padding:12px 20px 40px}
+form{display:flex;gap:6px;margin:6px 0 4px}
+input{font:inherit;flex:1 1 auto;padding:4px 10px;border:1px solid #c9c9c2;border-radius:6px}
+button{font:inherit;border:1px solid #2f6db3;border-radius:6px;background:#2f6db3;color:#fff;padding:4px 16px;cursor:pointer}
+button.plain{background:#fff;color:#2f6db3}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid #f0a020;outline-offset:1px}
+.hint{font-size:13px;color:#666;margin:0 0 14px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:6px 10px;border-bottom:1px solid #e4e4e0;vertical-align:top}
+th{font-size:13px;color:#666;font-weight:600;background:#fafaf8}
+td.n{text-align:right;white-space:nowrap}
+td.d{white-space:nowrap}
+a{color:#2f6db3}
+.tag{display:inline-block;font-size:12px;border-radius:4px;padding:0 6px;margin-left:6px;background:#eef2f6;color:#456}
+.tag.rec{background:#e8f3e8;color:#2c5d2c}
+.tag.none{background:#fdf0e0;color:#7a4a10}
+h2{font-size:16px;margin:22px 0 4px}
+h2 small{font-weight:400;color:#666;margin-left:8px}
+.hit{margin:2px 0 2px 4px;font-size:14px}
+.hit span{color:#888;font-size:12px;margin-right:8px}
+.empty{color:#888;margin-top:30px;text-align:center}
+</style></head><body>
+<header><span>127.0.0.1 ・ kikimimi 過去の会議（この PC の中だけ）</span><a href="/">いまの会議の要点へ</a></header>
+<main>
+<form id="f"><input id="q" autocomplete="off" placeholder="言葉で探す（要点・議事録・記録の中。空白で区切ると、全部が入っている行）" aria-label="探す言葉"><button type="submit">探す</button><button type="button" class="plain" id="all" hidden>一覧に戻る</button></form>
+<p class="hint" id="hint"></p>
+<div id="out"><div class="empty">読み込んでいます</div></div>
+</main>
+<script>
+const out = document.getElementById('out'), hint = document.getElementById('hint');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const link = (folder, text) => '<a href="/m/' + encodeURIComponent(folder) + '">' + esc(text) + '</a>';
+function when(r){
+  const s = (r.started_at || '').replace('T', ' ').slice(0, 16), e = (r.ended_at || '').slice(11, 16);
+  return s ? s + (e ? '〜' + e : '') : r.folder.slice(0, 15);
+}
+async function list(){
+  document.getElementById('all').hidden = true;
+  try{
+    const d = await (await fetch('/api/meetings', {cache:'no-store'})).json();
+    const rows = d.meetings || [];
+    if(!rows.length){ out.innerHTML = '<div class="empty">まだ会議の記録がありません</div>'; hint.textContent = ''; return; }
+    const none = rows.filter(r => r.ended && !r.minutes && r.lines >= 5).length;
+    hint.textContent = rows.length + ' 件。会議名を押すと、その会議の要点と議事録が開きます。' + (none ? '「議事録なし」の会議は、Claude のセッションで「/kikimimi」のあと「<フォルダ名> の議事録を書いて」と頼むと書けます。' : '');
+    out.innerHTML = '<table><thead><tr><th>日時</th><th>会議</th><th>記録</th><th>フォルダ名</th></tr></thead><tbody>' + rows.map(r =>
+      '<tr><td class="d">' + esc(when(r)) + '</td><td>' + link(r.folder, r.title || '（名前なし）') +
+      (r.mode === 'chat' ? '<span class="tag">雑談</span>' : '') +
+      (!r.ended ? '<span class="tag rec">記録中</span>' : r.minutes ? '' : r.lines >= 5 ? '<span class="tag none">議事録なし</span>' : '') +
+      '</td><td class="n">' + r.lines + ' 行</td><td class="d"><small>' + esc(r.folder) + '</small></td></tr>').join('') + '</tbody></table>';
+  }catch(e){ out.innerHTML = '<div class="empty">速記係に繋がりません</div>'; }
+}
+const NAME = {'minutes.md': '議事録', 'notes.md': '要点', 'record.txt': '記録', 'record_fixed.txt': '直した記録'};
+async function find(q){
+  document.getElementById('all').hidden = false;
+  try{
+    const d = await (await fetch('/api/find?q=' + encodeURIComponent(q), {cache:'no-store'})).json();
+    const hits = d.hits || [];
+    hint.textContent = hits.length ? '「' + q + '」が ' + hits.length + ' 行見つかりました' + (hits.length >= 30 ? '（多いので 30 行まで。言葉を足すと絞れます）' : '') : '';
+    if(!hits.length){ out.innerHTML = '<div class="empty">「' + esc(q) + '」は見つかりませんでした</div>'; return; }
+    let html = '', last = '';
+    for(const h of hits){
+      if(h.folder !== last){ last = h.folder; html += '<h2>' + link(h.folder, h.title || h.folder) + '<small>' + esc(h.date) + '</small></h2>'; }
+      html += '<div class="hit"><span>' + (NAME[h.file] || esc(h.file)) + '</span>' + esc(h.text) + '</div>';
+    }
+    out.innerHTML = html;
+  }catch(e){ out.innerHTML = '<div class="empty">速記係に繋がりません</div>'; }
+}
+document.getElementById('f').addEventListener('submit', e => { e.preventDefault(); const q = document.getElementById('q').value.trim(); q ? find(q) : list(); });
+document.getElementById('all').addEventListener('click', () => { document.getElementById('q').value = ''; list(); });
+list();
+</script></body></html>

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1272" font-family="Hiragino Sans, Yu Gothic UI, Meiryo, Segoe UI, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect x="0" y="0" width="1200" height="1272" rx="0" fill="#f7fafc" stroke="none" stroke-width="2"/>
+<text x="600" y="50" font-size="30" fill="#1e293b" font-weight="700" text-anchor="middle">会議の発言が、画面の「要点」になるまで</text>
+<text x="600" y="84" font-size="19" fill="#475569" font-weight="400" text-anchor="middle">速記係が書き、連絡係が届け、Claude がまとめる</text>
+<rect x="30" y="104" width="1140" height="92" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="58" cy="132" r="17" fill="#1e293b"/>
+<text x="58" y="139" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="86" y="139" font-size="19" fill="#1e293b" font-weight="700" text-anchor="start">始まり</text>
+<text x="160" y="139" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">Claude に「/kikimimi」と打つと、速記係と連絡係が動き出して待つ。会議が始まって「始めて」ボタンを押すと、記録が始まる。</text>
+<text x="86" y="174" font-size="16" fill="#475569" font-weight="400" text-anchor="start">アドオンを入れた Meet と Discord では、「始めて」は要らない（会議に入ると始まる）。相手の名前も付く（付かない人もいる）。</text>
+<rect x="30" y="216" width="728" height="508" rx="16" fill="#e8f2fb" stroke="#8fbbe0" stroke-width="2"/>
+<text x="54" y="252" font-size="20" fill="#0369a1" font-weight="700" text-anchor="start">あなたの PC の中</text>
+<rect x="54" y="284" width="170" height="122" rx="8" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<rect x="54" y="284" width="170" height="18" rx="8.0" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<g transform="translate(100,340) scale(0.7)"><circle r="20" fill="#94a3b8"/><path d="M-34 58q0-32 34-32q34 0 34 32z" fill="#94a3b8"/></g>
+<g transform="translate(178,340) scale(0.7)"><circle r="20" fill="#94a3b8"/><path d="M-34 58q0-32 34-32q34 0 34 32z" fill="#94a3b8"/></g>
+<text x="139" y="436" font-size="21" fill="#1e293b" font-weight="700" text-anchor="middle">会議</text>
+<text x="139" y="462" font-size="16" fill="#475569" font-weight="400" text-anchor="middle">相手の声と、自分の声</text>
+<line x1="232" y1="354" x2="282" y2="354" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<text x="258" y="338" font-size="17" fill="#1e293b" font-weight="700" text-anchor="middle">音</text>
+<rect x="296" y="278" width="214" height="232" rx="14" fill="#fff" stroke="#0369a1" stroke-width="3"/>
+<g transform="translate(403,316) scale(1.0)"><circle r="20" fill="#0369a1"/><path d="M-34 58q0-32 34-32q34 0 34 32z" fill="#0369a1"/></g>
+<g transform="translate(403,316) scale(1.0)"><path d="M-23 0a23 23 0 0 1 46 0" fill="none" stroke="#1e293b" stroke-width="5"/><rect x="-29" y="-5" width="11" height="18" rx="4" fill="#1e293b"/><rect x="18" y="-5" width="11" height="18" rx="4" fill="#1e293b"/></g>
+<circle cx="318" cy="300" r="17" fill="#1e293b"/>
+<text x="318" y="307" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="403" y="410" font-size="25" fill="#0369a1" font-weight="700" text-anchor="middle">速記係</text>
+<text x="403" y="434" font-size="15" fill="#0369a1" font-weight="400" text-anchor="middle">（プログラム）</text>
+<text x="403" y="458" font-size="17" fill="#1e293b" font-weight="400" text-anchor="middle">音を聞いて、1 発言ずつ</text>
+<text x="403" y="480" font-size="17" fill="#1e293b" font-weight="400" text-anchor="middle">文字にする</text>
+<text x="403" y="501" font-size="14" fill="#475569" font-weight="400" text-anchor="middle">話が途切れて約 1 秒で書く</text>
+<line x1="514" y1="354" x2="542" y2="354" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<text x="531" y="338" font-size="16" fill="#1e293b" font-weight="700" text-anchor="middle">書く</text>
+<rect x="556" y="278" width="184" height="196" rx="4" fill="#fffef5" stroke="#a3a3a3" stroke-width="2"/>
+<text x="568" y="304" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">記録</text>
+<text x="606" y="304" font-size="14" fill="#475569" font-weight="400" text-anchor="start">（文字のファイル）</text>
+<text x="568" y="336" font-size="15" fill="#1e293b" font-weight="400" text-anchor="start">相手: 来週の定例は、</text>
+<text x="606" y="361" font-size="15" fill="#1e293b" font-weight="400" text-anchor="start">水曜にしませんか</text>
+<text x="568" y="396" font-size="15" fill="#1e293b" font-weight="400" text-anchor="start">自分: いいですね。</text>
+<text x="606" y="421" font-size="15" fill="#1e293b" font-weight="400" text-anchor="start">そうしましょう</text>
+<text x="568" y="458" font-size="14" fill="#475569" font-weight="400" text-anchor="start">発言のたびに増えていく</text>
+<line x1="648" y1="480" x2="648" y2="536" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<text x="634" y="514" font-size="16" fill="#1e293b" font-weight="700" text-anchor="end">増えた分を読む</text>
+<rect x="368" y="550" width="372" height="158" rx="14" fill="#fff" stroke="#0369a1" stroke-width="3"/>
+<g transform="translate(424,614) scale(1.0)"><circle r="20" fill="#0369a1"/><path d="M-34 58q0-32 34-32q34 0 34 32z" fill="#0369a1"/></g>
+<g transform="translate(444,640) scale(1.0)"><rect width="28" height="34" rx="3" fill="#fffef5" stroke="#1e293b" stroke-width="2"/><path d="M6 10h16M6 18h16M6 26h10" stroke="#1e293b" stroke-width="2"/></g>
+<circle cx="390" cy="572" r="17" fill="#1e293b"/>
+<text x="390" y="579" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="488" y="588" font-size="25" fill="#0369a1" font-weight="700" text-anchor="start">連絡係</text>
+<text x="568" y="587" font-size="15" fill="#0369a1" font-weight="400" text-anchor="start">（プログラム）</text>
+<text x="488" y="620" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">間をおいて記録を見て、</text>
+<text x="488" y="646" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">増えた発言を Claude に届ける</text>
+<text x="488" y="676" font-size="15" fill="#475569" font-weight="400" text-anchor="start">会議の始まりと終わりも知らせる</text>
+<rect x="54" y="550" width="296" height="158" rx="12" fill="#e7f6ea" stroke="#15803d" stroke-width="2"/>
+<g transform="translate(74,582) scale(1.0)"><rect width="30" height="24" rx="4" fill="#15803d"/><path d="M6 0v-8a9 9 0 0 1 18 0v8" fill="none" stroke="#15803d" stroke-width="5"/></g>
+<text x="118" y="602" font-size="19" fill="#166534" font-weight="700" text-anchor="start">録った音は外に出さない</text>
+<text x="74" y="644" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">文字にするのも PC の中。</text>
+<text x="74" y="670" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">Claude に渡すのは文字だけ</text>
+<rect x="838" y="216" width="332" height="508" rx="16" fill="#fff3e6" stroke="#eab07a" stroke-width="2"/>
+<text x="858" y="252" font-size="20" fill="#9a3412" font-weight="700" text-anchor="start">Claude（会議用のセッション）</text>
+<g transform="translate(1004,320) scale(1.0)"><circle r="42" fill="#ea7a3b"/><path d="M0-30L6-6L30 0L6 6L0 30L-6 6L-30 0L-6-6Z" fill="#fff"/></g>
+<circle cx="882" cy="320" r="17" fill="#1e293b"/>
+<text x="882" y="327" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<text x="1004" y="398" font-size="25" fill="#9a3412" font-weight="700" text-anchor="middle">Claude</text>
+<text x="1004" y="426" font-size="17" fill="#1e293b" font-weight="400" text-anchor="middle">連絡係が届けるたびに動く</text>
+<rect x="858" y="450" width="292" height="250" rx="14" fill="#fff" stroke="#ea7a3b" stroke-width="3"/>
+<circle cx="878" cy="476" r="6" fill="#ea7a3b"/>
+<text x="892" y="482" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">要点を書く</text>
+<text x="892" y="505" font-size="15" fill="#475569" font-weight="400" text-anchor="start">いま話していること・決まったこと</text>
+<circle cx="878" cy="532" r="6" fill="#ea7a3b"/>
+<text x="892" y="538" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">言葉や探し物を調べる</text>
+<text x="892" y="561" font-size="15" fill="#475569" font-weight="400" text-anchor="start">頼まれなくても、Web や PC の中で</text>
+<circle cx="878" cy="588" r="6" fill="#ea7a3b"/>
+<text x="892" y="594" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">あなたの質問に答える</text>
+<text x="892" y="617" font-size="15" fill="#475569" font-weight="400" text-anchor="start">「いま何の話？」と聞ける</text>
+<circle cx="878" cy="644" r="6" fill="#ea7a3b"/>
+<text x="892" y="650" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">議事録を書く</text>
+<text x="892" y="673" font-size="15" fill="#475569" font-weight="400" text-anchor="start">会議が終わったら</text>
+<line x1="746" y1="628" x2="840" y2="628" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<text x="798" y="608" font-size="16" fill="#1e293b" font-weight="700" text-anchor="middle">届ける</text>
+<line x1="898" y1="774" x2="898" y2="740" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<text x="882" y="756" font-size="17" fill="#1e293b" font-weight="700" text-anchor="end">質問する</text>
+<line x1="1004" y1="728" x2="1004" y2="770" stroke="#334155" stroke-width="5" marker-end="url(#a)"/>
+<text x="1021" y="756" font-size="17" fill="#1e293b" font-weight="700" text-anchor="start">要点を書く・答える</text>
+<rect x="30" y="784" width="1140" height="276" rx="16" fill="#eef2f7" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="68" cy="813" r="17" fill="#1e293b"/>
+<text x="68" y="820" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<text x="96" y="820" font-size="20" fill="#334155" font-weight="700" text-anchor="start">あなたが見る画面の例（Claude のアプリ）</text>
+<rect x="54" y="836" width="1092" height="204" rx="8" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<line x1="560" y1="836" x2="560" y2="1040" stroke="#64748b" stroke-width="2"/>
+<text x="76" y="868" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">左: Claude との会話</text>
+<text x="256" y="868" font-size="15" fill="#475569" font-weight="400" text-anchor="start">（会議の最中も質問できる）</text>
+<rect x="378" y="886" width="160" height="40" rx="18" fill="#dbeafe" stroke="none" stroke-width="0"/>
+<text x="458" y="912" font-size="17" fill="#1e293b" font-weight="400" text-anchor="middle">いま何の話？</text>
+<rect x="76" y="942" width="400" height="74" rx="14" fill="#fff3e6" stroke="none" stroke-width="0"/>
+<text x="94" y="972" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">定例の曜日の話です。</text>
+<text x="94" y="998" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">来週は水曜にすることになりました。</text>
+<text x="582" y="868" font-size="18" fill="#1e293b" font-weight="700" text-anchor="start">右: 要点</text>
+<text x="658" y="868" font-size="15" fill="#475569" font-weight="400" text-anchor="start">（Claude が書くたびに、新しくなる）</text>
+<text x="582" y="906" font-size="17" fill="#9a3412" font-weight="700" text-anchor="start">いま話していること</text>
+<text x="596" y="932" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">来週の定例を、何曜日にするか。</text>
+<text x="582" y="974" font-size="17" fill="#9a3412" font-weight="700" text-anchor="start">決まったこと</text>
+<text x="596" y="1000" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">来週の定例は水曜にする。</text>
+<rect x="30" y="1076" width="1140" height="72" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="58" cy="1112" r="17" fill="#1e293b"/>
+<text x="58" y="1119" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+<text x="86" y="1119" font-size="19" fill="#1e293b" font-weight="700" text-anchor="start">終わり</text>
+<text x="160" y="1119" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">「終わった」と書く（アドオンがあれば、会議を出るだけ）。Claude が議事録を書き、右の欄に出る。</text>
+<rect x="30" y="1164" width="1140" height="84" rx="12" fill="#e7f6ea" stroke="#15803d" stroke-width="2"/>
+<text x="54" y="1198" font-size="18" fill="#166534" font-weight="700" text-anchor="start">役を分けている理由:</text>
+<text x="222" y="1198" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">文字にするのも、会議を待つのも、Claude ではない小さなプログラムがする。</text>
+<text x="54" y="1228" font-size="17" fill="#1e293b" font-weight="400" text-anchor="start">その分は Claude の使用量を使わない。使うのは、Claude が発言を読んで要点や議事録を書くとき、調べるとき、答えるとき。</text>
+</svg>

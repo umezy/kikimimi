@@ -1,0 +1,21 @@
+# 会議の記録（音・文字・名前・要点・議事録）。手元だけに置き、GitHub には上げない
+meetings/
+
+# 聞き間違えやすい語の表。会議に出た名前が入るので、手元だけに置く
+words.md
+
+# Python の環境
+.venv/
+__pycache__/
+*.egg-info/
+
+# 秘密や会議の音を誤ってコミットしないように
+.env
+*.wav
+*.flac
+
+# 設定・Discord の鍵・試しのログ（ふだんはホームの .kikimimi にあり、ここには出来ない。置き間違えたときのため）
+/config.toml
+discord_token.json
+discord_probe_*.jsonl
+recorder.log

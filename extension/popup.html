@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>kikimimi</title>
+<style>
+  body { font: 13px/1.5 system-ui, "Segoe UI", "Yu Gothic UI", sans-serif; margin: 0; padding: 12px 14px; width: 360px; color: #202124; }
+  h1 { font-size: 15px; margin: 0 0 8px; }
+  h2 { font-size: 12px; margin: 12px 0 4px; color: #5f6368; font-weight: 600; }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-weight: 600; }
+  .ok { background: #e6f4ea; color: #137333; }
+  .ng { background: #fce8e6; color: #c5221f; }
+  .mid { background: #fef7e0; color: #b06000; }
+  .off { background: #f1f3f4; color: #5f6368; }
+  dl { display: grid; grid-template-columns: 9em 1fr; gap: 2px 8px; margin: 4px 0; }
+  dt { color: #5f6368; }
+  dd { margin: 0; word-break: break-all; }
+  .note { color: #5f6368; font-size: 12px; margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 12px; }
+  td { padding: 2px 4px; border-top: 1px solid #eee; vertical-align: top; }
+  td:first-child { white-space: nowrap; color: #5f6368; }
+  .found { color: #137333; }
+  .missing { color: #c5221f; }
+  details { margin-top: 6px; }
+  summary { cursor: pointer; color: #5f6368; font-size: 12px; }
+  footer { margin-top: 12px; border-top: 1px solid #eee; padding-top: 8px; }
+  a { color: #1a73e8; }
+</style>
+</head>
+<body>
+<h1>kikimimi（Google Meet）</h1>
+
+<h2>速記係（この PC の 127.0.0.1:8765）</h2>
+<div id="link"><span class="badge off">確かめています</span></div>
+<dl id="recording"></dl>
+
+<h2>このタブ</h2>
+<div id="tab" class="note">確かめています</div>
+<dl id="tabInfo"></dl>
+
+<details id="hooksBox">
+  <summary>読めている手がかり（Meet のページの作りが変わったときに見る）</summary>
+  <table id="hooks"></table>
+  <p class="note">見つからない物は、拡張の meet_selectors.js を直します（extension/README.md の「壊れたとき」）。</p>
+</details>
+
+<footer><a href="#" id="openOptions">設定（記録しない会議）</a></footer>
+
+<script src="config.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

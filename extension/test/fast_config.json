@@ -1,0 +1,15 @@
+{
+  "_": "確かめ用に config.js の待ち時間を短くする値（作り物の Meet の筋書きが 20 秒ほどで終わるように）。mock_meet.html の fast=1 と e2e_browser.mjs が使う。",
+  "TITLE_WAIT_MS": 1500,
+  "LEAVE_GONE_MS": 1000,
+  "ALWAYS_LIT_MS": 3000,
+  "STUCK_LIT_MS": 2000,
+  "HEALTH_AFTER_MS": {
+    "no_speaker_indicator": 4000,
+    "no_participant_names": 3000,
+    "no_self_name": 3000
+  },
+  "HEALTH_REPEAT_MS": 60000,
+  "HEARTBEAT_MS": 3000,
+  "RETRY_MS": 1000
+}

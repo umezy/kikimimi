@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "kikimimi（Google Meet）",
+  "version": "0.1.0",
+  "description": "Google Meet の会議の始まりと終わり、話している人の名前を、この PC の速記係（127.0.0.1:8765）に知らせます。音は取りません。",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage", "alarms"],
+  "host_permissions": ["http://127.0.0.1:8765/*", "https://meet.google.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://meet.google.com/*"],
+      "js": ["config.js", "meet_selectors.js", "content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "action": {
+    "default_title": "kikimimi",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}
