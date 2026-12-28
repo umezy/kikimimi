@@ -109,6 +109,10 @@ https://github.com/umezy/kikimimi のスキル「ききみみ」を入れてく�
 | [速記係の受け口](docs/recorder-api.md) | 拡張から速記係へ送る知らせの形 |
 | [スキルの手順](skills/kikimimi/SKILL.md) | 会議用のセッションの Claude が読む手順 |
 
+## 新しい知らせと感想
+
+更新は、作者の X（[@umezu_y](https://x.com/umezu_y)）で知らせる。使ってみた感想も、そこに送ってほしい。うまく動かないときは、[Issues](https://github.com/umezy/kikimimi/issues) に書いてほしい。
+
 ## ライセンス
 
 このリポジトリは MIT（[LICENSE](LICENSE)）。Meet のアドオンの一部は、[anarlog](https://github.com/fastrepl/anarlog)（MIT）のコードをもとにした（[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)）。
