@@ -111,7 +111,7 @@ https://github.com/umezy/kikimimi のスキル「ききみみ」を入れてく�
 
 ## 新しい知らせと感想
 
-更新の知らせと、使い方の小ネタは、作者の X（[@umezu_y](https://x.com/umezu_y)）に書いている。使ってみた感想も、そこで受け付けている。うまく動かないときは、[Issues](https://github.com/umezy/kikimimi/issues) に書いてほしい。
+更新は、作者の X（[@umezu_y](https://x.com/umezu_y)）で知らせる。使ってみた感想も、そこに送ってほしい。うまく動かないときは、[Issues](https://github.com/umezy/kikimimi/issues) に書いてほしい。
 
 ## ライセンス
 
